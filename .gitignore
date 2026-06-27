@@ -1,0 +1,23 @@
+# Environment variables (never commit secrets)
+.env
+
+# Virtual environments
+.venv/
+.venv_run/
+.venv_start/
+
+# macOS
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# VS Code
+.vscode/
+
+# SQLite databases (generated)
+*.db
